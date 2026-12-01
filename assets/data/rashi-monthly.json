@@ -1,4 +1,4 @@
-{"series":"Rashi arecanut, Karnataka monthly price","variety":"Rashi","state":"Karnataka","unit":"INR/quintal","measure":"AGMARKNET arrival-weighted monthly modal price","source":"AGMARKNET via the Adike Naadi API","source_url":"https://adikenaadi.com/monthly-trends","fetched_at":"2026-11-26T20:47:26.760Z","points":[["2021-01",41675],
+{"series":"Rashi arecanut, Karnataka monthly price","variety":"Rashi","state":"Karnataka","unit":"INR/quintal","measure":"AGMARKNET arrival-weighted monthly modal price","source":"AGMARKNET via the Adike Naadi API","source_url":"https://adikenaadi.com/monthly-trends","fetched_at":"2026-12-01T21:46:27.341Z","points":[["2021-01",41675],
 ["2021-02",42741],
 ["2021-03",41637],
 ["2021-04",41106],
@@ -67,4 +67,5 @@
 ["2026-07",50990],
 ["2026-08",50637],
 ["2026-09",47805],
-["2026-10",47063]]}
+["2026-10",47063],
+["2026-11",null]]}
